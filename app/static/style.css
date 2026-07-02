@@ -1,0 +1,84 @@
+:root {
+    color-scheme: light dark;
+    --card-bg: #4a5568;
+    --card-flipped: #2d3748;
+    --card-matched: #38a169;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+    margin: 0;
+}
+
+main {
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.card {
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 8px;
+    background: var(--card-bg);
+    color: white;
+    font-size: 1.75rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease;
+}
+
+.card:disabled {
+    cursor: default;
+}
+
+.card.flipped {
+    background: var(--card-flipped);
+}
+
+.card.matched {
+    background: var(--card-matched);
+}
+
+.message {
+    min-height: 1.5rem;
+    font-weight: 600;
+}
+
+button {
+    padding: 0.4rem 0.9rem;
+    border-radius: 6px;
+    border: none;
+    background: #3182ce;
+    color: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+button:hover {
+    background: #2b6cb0;
+}
